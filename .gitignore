@@ -1,0 +1,19 @@
+# Environment / credentials — never commit these
+.env
+*.env
+
+# Report output files
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
